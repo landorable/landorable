@@ -6,7 +6,7 @@
 <tr>
 <td align="center" valign="top">
 
-<img src="https://file.garden/aeWblX8drAn4J6VK/ezgif.com-gif-m.gif" width="250">
+<img src="https://file.garden/aeWblX8drAn4J6VK/ezgif.com-gif-m.gif" width="200">
 
 </td>
 </tr>
