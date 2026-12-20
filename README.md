@@ -6,9 +6,9 @@
 <tr>
 <td align="center" valign="top">
 
-ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/ezgif.com-gif-m.gif" width="200">
+ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/ezgif.com-gif-m.gif" width="160">
 
-<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled559_20261220165128.png" width="80">
+<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled559_20261220165128.png" width="100"> 
 
 </td>
 </tr>
