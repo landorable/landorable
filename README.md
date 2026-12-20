@@ -8,7 +8,7 @@
 
 ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/ezgif.com-gif-m.gif" width="200">
 
-<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled559_20261220165128.png" width="100">
+<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled559_20261220165128.png" width="80">
 
 </td>
 </tr>
